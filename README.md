@@ -1,10 +1,16 @@
 # End-to-End Cyber Kill Chain Simulation & Detection & Investigation Lab
 
-> Professional SOC lab covering adversary simulation, endpoint telemetry, detection engineering, investigation, and incident response across Wazuh and future security tooling.
+> Hands-on SOC home lab: I run a controlled attack step, detect it in Wazuh, investigate it and write the incident report. Phase 1 of 9 is published; the project is ongoing.
 
 ## Project Status
 
-Baseline preparation is complete - lab health, Sysmon telemetry, and Wazuh ingestion are validated. The published Phase 1 reconnaissance case study is complete, while advanced comparison variants are intentionally deferred until the core phase sequence is fully implemented.
+**This project is ongoing.**
+
+- **Done:** the lab baseline (agent health, Sysmon telemetry, Wazuh ingestion) and Phase 1, Reconnaissance, from attack to incident report.
+- **Next:** Phase 2, Execution.
+- **Planned:** Phases 3 to 9, each added once it has its own evidence, detection and report. Their folders hold plans only for now.
+
+Variants of Phase 1 with other tools (Suricata, EDR) come after the main phases.
 
 ## Project Overview
 
@@ -26,7 +32,7 @@ If you are reviewing the project for the first time, use this reading order:
 |---|---|---|
 | Project foundation | :white_check_mark: Completed | Repository standards, templates, and documentation controls are in place |
 | Lab baseline | :white_check_mark: Completed | Agent health, network paths, Sysmon, and Wazuh ingestion are validated |
-| Published attack scenarios | :white_check_mark: Completed | Phase 1 reconnaissance is published as a completed primary case study, with advanced comparison variants deferred for later expansion |
+| Attack scenarios | :construction: In progress (1 of 9) | Phase 1 reconnaissance is published; Phases 2 to 9 are planned |
 | Evidence handling | :white_check_mark: Completed | Screenshots are stored with naming standards and SHA-256 inventory |
 
 ## Objectives
