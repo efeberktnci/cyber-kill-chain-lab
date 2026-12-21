@@ -139,4 +139,4 @@ All activity is intended for an isolated, authorized lab. Techniques and evidenc
 
 ## License
 
-Copyright is currently reserved. An explicit open-source license will be selected before the first public release; absence of a license does not grant reuse rights.
+All rights reserved. You are welcome to read it and learn from it; please ask before reusing it.
